@@ -5,9 +5,8 @@
 #### Feel free to find my mistakes, suggest new crawlign techniques and contact me if you see any problem.
 
 #### The project is on development. 
-#### I will update this wiki as I make a progress. Now, I can crawl 'On this day' section of Wikipedia Turkish Main Page
+#### I will update this wiki as I make a progress. Now, I can crawl 'On this day' section of [Wikipedia Turkish Main Page](https://tr.wikipedia.org/wiki/Anasayfa) 
 
-[Turkish Wikipedia](https://tr.wikipedia.org/wiki/Anasayfa)
 
 #### As of 16 February:
 ![image](https://user-images.githubusercontent.com/44057640/74612240-773e7880-5114-11ea-8ae1-037ff1916fe8.png)
